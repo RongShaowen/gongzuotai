@@ -1,0 +1,23 @@
+{
+  "name": "materials-workbench",
+  "version": "0.1.0",
+  "description": "Local-only materials R&D workbench demo. PDFs stay in the browser.",
+  "type": "module",
+  "main": "server.py",
+  "scripts": {
+    "test": "node --test test/extract.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://origin.cursor.com/git/kent-cn6w1/tmp-048adc925edaf8b7.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.1.0"
+  }
+}
